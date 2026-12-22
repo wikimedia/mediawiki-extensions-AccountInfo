@@ -1,0 +1,15 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"accountinfo": "کھاتہ معلومات",
+	"accountinfo-desc": "ورتن آلے کوں اوندے بارے ذخیرہ تھئی نجی معلومات ݙیکھݨ دی اجازت ݙیندی ہے",
+	"accountinfo-ts": "ویلا مہر",
+	"accountinfo-ip": "IP پتہ",
+	"accountinfo-ua": "ورتن آلا ایجنٹ",
+	"accountinfo-xff": "XFF سرخی",
+	"accountinfo-length": "معلومات $1 کیتے رکھی ویندی ہے۔",
+	"accountinfo-now": "ہݨ"
+}
